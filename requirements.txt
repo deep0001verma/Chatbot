@@ -1,0 +1,14 @@
+openai
+langchain
+streamlit
+google-generativeai
+python-dotenv
+chromadb
+PyPDF2 # directly extract data from pdf
+faiss-cpu
+langchain_google_genai 
+psycopg2
+pdf2image # its convert data into images and after that we need poppler for extracting data
+youtube_transcript_api
+pathlib
+ipython
